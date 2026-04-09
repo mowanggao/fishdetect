@@ -1,0 +1,44 @@
+train: C:\Users\gaoguoxiang\Desktop\fishclassfication36\fishclassfication\datasets\train
+val: C:\Users\gaoguoxiang\Desktop\fishclassfication36\fishclassfication\datasets\val
+test: C:\Users\gaoguoxiang\Desktop\fishclassfication36\fishclassfication\datasets\test
+
+
+nc: 36
+names: [
+    'Aurelia aurita',
+    'Belone belone',
+    'Chelidonichthys lucerna',
+    'Chelon auratus',
+    'Chelon labrosus',
+    'Conger conger',
+    'Ctenolabrus rupestris',
+    'Cyclopterus lumpus',
+    'Dicentrarchus labrax',
+    'Entelurus aequoreus',
+    'Eutrigla gurnardus',
+    'Hippocampus guttulatus',
+    'Labrus bergylta',
+    'Labrus mixtus',
+    'Lophius piscatorius',
+    'Merlangius merlangus',
+    'Mullus barbatus',
+    'Mullus surmuletus',
+    'Mustelus asterias',
+    'Parablennius gattorugine',
+    'Platichthys flesus',
+    'Pleuronectes platessa',
+    'Pollachius pollachius',
+    'Pomatoschistus pictus',
+    'Raja clavata',
+    'Raja undulata',
+    'Scomber scombrus',
+    'Scophthalmus maximus',
+    'Scyliorhinus canicula',
+    'Solea solea',
+    'Spondyliosoma cantharus',
+    'Squalus acanthias',
+    'Squatina squatina',
+    'Symphodus melops',
+    'Trisopterus luscus',
+    'Zeugopterus punctatus'
+]
